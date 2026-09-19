@@ -1,0 +1,24 @@
+# datasets and videos are not redistributed (see each project's README)
+**/data/*
+!**/data/annotations.json
+*.mp4
+*.avi
+*.mov
+
+# model weights and caches
+*.pt
+*.task
+*.npy
+*.npz
+models/*.pt
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# misc
+screen_recording/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,31 @@
+# Visual Analytics for Human Activity
+
+My projects from the **Visual Analytics for Human Activity** course at Purdue University Indianapolis (Fall 2026). The course is about getting information out of videos of people: motion, shape, pose, detection and tracking, mostly in sports.
+
+Each folder is one assignment: the code, the result figures and tables, and the report I handed in. Each one has its own README with what I did, the main results and how to run it.
+
+| # | Project | Submitted | What it's about |
+|---|---|---|---|
+| 01 | [Player detection + optical flow vs block matching](01-player-detection-optical-flow/) | Sep 18, 2026 | Farnebäck optical flow vs my own block matching on soccer and weightlifting clips; players found with DBSCAN on (x, y, t) and split into teams with K-means on colour histograms. |
+
+## Tools
+
+Python 3.9+, OpenCV, NumPy, SciPy, scikit-learn, Matplotlib, Ultralytics YOLO11 (detection, segmentation, pose), MediaPipe, PyTorch + PyTorch Geometric, pgmpy. Where the assignment asked for it, I wrote the algorithm myself instead of using a library (block matching, Lucas–Kanade, ICP, inverse kinematics, the coverage MRF, the Kalman filter, Hungarian algorithm and JPDA).
+
+## Running a project
+
+Every project stands on its own:
+
+```bash
+cd <project>/code
+pip install -r requirements.txt
+python <main script> --show
+```
+
+`--show` opens a window with the results as they're produced. The exact commands are in each project's README.
+
+## Data
+
+The videos and datasets are **not** in this repo (course videos, clips from the Kaggle football videos dataset, AthletePose3D, SoccerTrack v2 and the Yoga Poses dataset), either because of their licences or their size. Each README says which files it needs and where to get them. Model weights aren't included either; YOLO downloads them automatically on the first run.
+
+— Arfeen Hassan
