@@ -1,0 +1,22 @@
+{
+ "video": "snatch_45",
+ "frames": 50,
+ "width": 960,
+ "height": 540,
+ "pair_a": 16,
+ "vmax": 17.0,
+ "arrow_x": 1,
+ "t_of_ms": 168.805,
+ "t_bm_ms": 338.5518,
+ "t_clean_ms": 57.3301,
+ "mean_of": 0.6941,
+ "mean_bm": 0.6438,
+ "max_p99_of": 20.6725,
+ "epe_moving": 3.3726,
+ "frac_cleaned": 0.0469,
+ "exh_ms": 1809.6784,
+ "hier_ms_bench": 345.3929,
+ "identical": 0.9727,
+ "ops_exhaustive": 1081600,
+ "ops_hierarchical": 33360
+}

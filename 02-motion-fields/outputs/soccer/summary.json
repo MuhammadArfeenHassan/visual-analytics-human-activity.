@@ -1,0 +1,22 @@
+{
+ "video": "soccer",
+ "frames": 50,
+ "width": 1280,
+ "height": 720,
+ "pair_a": 42,
+ "vmax": 11.4922,
+ "arrow_x": 3,
+ "t_of_ms": 266.8451,
+ "t_bm_ms": 605.4895,
+ "t_clean_ms": 105.3727,
+ "mean_of": 2.3252,
+ "mean_bm": 3.7656,
+ "max_p99_of": 13.8638,
+ "epe_moving": 2.4985,
+ "frac_cleaned": 0.3871,
+ "exh_ms": 1799.7163,
+ "hier_ms_bench": 601.841,
+ "identical": 0.7025,
+ "ops_exhaustive": 614656,
+ "ops_hierarchical": 31440
+}

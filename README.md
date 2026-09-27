@@ -7,6 +7,7 @@ Each folder is one assignment: the code, the result figures and tables, and the 
 | # | Project | Submitted | What it's about |
 |---|---|---|---|
 | 01 | [Player detection + optical flow vs block matching](01-player-detection-optical-flow/) | Sep 18, 2026 | Farnebäck optical flow vs my own block matching on soccer and weightlifting clips; players found with DBSCAN on (x, y, t) and split into teams with K-means on colour histograms. |
+| 02 | [Motion fields: optical flow vs block matching](02-motion-fields/) | Sep 26, 2026 | Arrow plots and magnitude heatmap videos of both motion fields; coarse-to-fine block matching (~5× faster than exhaustive) and a cleaning step for noisy vectors. |
 
 ## Tools
 

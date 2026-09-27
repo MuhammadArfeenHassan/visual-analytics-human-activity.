@@ -1,0 +1,22 @@
+{
+ "video": "kbswing_45",
+ "frames": 50,
+ "width": 960,
+ "height": 540,
+ "pair_a": 12,
+ "vmax": 10.4141,
+ "arrow_x": 1,
+ "t_of_ms": 167.8599,
+ "t_bm_ms": 336.5373,
+ "t_clean_ms": 57.496,
+ "mean_of": 0.2951,
+ "mean_bm": 0.216,
+ "max_p99_of": 21.0575,
+ "epe_moving": 2.7156,
+ "frac_cleaned": 0.0351,
+ "exh_ms": 1770.0993,
+ "hier_ms_bench": 334.1272,
+ "identical": 0.9874,
+ "ops_exhaustive": 1081600,
+ "ops_hierarchical": 33360
+}
