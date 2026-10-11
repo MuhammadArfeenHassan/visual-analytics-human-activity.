@@ -1,0 +1,5 @@
+ultralytics>=8.3
+mediapipe
+opencv-python
+numpy
+matplotlib
