@@ -1,0 +1,1036 @@
+{
+ "frame": 0,
+ "time_s": 0.0,
+ "vertices": [
+  {
+   "id": 0,
+   "team": 0,
+   "jersey": 3,
+   "pos": [
+    43.05,
+    35.36
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "speed": 0.0,
+   "heading": 0.0,
+   "acc": [
+    0.0,
+    0.0
+   ],
+   "trajectory": [
+    [
+     43.05,
+     35.36
+    ]
+   ],
+   "dist_ball": null
+  },
+  {
+   "id": 1,
+   "team": 0,
+   "jersey": 6,
+   "pos": [
+    27.3,
+    33.32
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "speed": 0.0,
+   "heading": 0.0,
+   "acc": [
+    0.0,
+    0.0
+   ],
+   "trajectory": [
+    [
+     27.3,
+     33.32
+    ]
+   ],
+   "dist_ball": null
+  },
+  {
+   "id": 2,
+   "team": 0,
+   "jersey": 9,
+   "pos": [
+    30.45,
+    23.8
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "speed": 0.0,
+   "heading": 0.0,
+   "acc": [
+    0.0,
+    0.0
+   ],
+   "trajectory": [
+    [
+     30.45,
+     23.8
+    ]
+   ],
+   "dist_ball": null
+  },
+  {
+   "id": 3,
+   "team": 0,
+   "jersey": 12,
+   "pos": [
+    6.3,
+    27.2
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "speed": 0.0,
+   "heading": 0.0,
+   "acc": [
+    0.0,
+    0.0
+   ],
+   "trajectory": [
+    [
+     6.3,
+     27.2
+    ]
+   ],
+   "dist_ball": null
+  },
+  {
+   "id": 4,
+   "team": 0,
+   "jersey": 14,
+   "pos": [
+    47.25,
+    67.32
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "speed": 0.0,
+   "heading": 0.0,
+   "acc": [
+    0.0,
+    0.0
+   ],
+   "trajectory": [
+    [
+     47.25,
+     67.32
+    ]
+   ],
+   "dist_ball": null
+  },
+  {
+   "id": 5,
+   "team": 0,
+   "jersey": 26,
+   "pos": [
+    22.05,
+    18.36
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "speed": 0.0,
+   "heading": 0.0,
+   "acc": [
+    0.0,
+    0.0
+   ],
+   "trajectory": [
+    [
+     22.05,
+     18.36
+    ]
+   ],
+   "dist_ball": null
+  },
+  {
+   "id": 6,
+   "team": 0,
+   "jersey": 29,
+   "pos": [
+    49.35,
+    5.44
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "speed": 0.0,
+   "heading": 0.0,
+   "acc": [
+    0.0,
+    0.0
+   ],
+   "trajectory": [
+    [
+     49.35,
+     5.44
+    ]
+   ],
+   "dist_ball": null
+  },
+  {
+   "id": 7,
+   "team": 0,
+   "jersey": 35,
+   "pos": [
+    23.1,
+    61.88
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "speed": 0.0,
+   "heading": 0.0,
+   "acc": [
+    0.0,
+    0.0
+   ],
+   "trajectory": [
+    [
+     23.1,
+     61.88
+    ]
+   ],
+   "dist_ball": null
+  },
+  {
+   "id": 8,
+   "team": 0,
+   "jersey": 45,
+   "pos": [
+    34.65,
+    46.24
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "speed": 0.0,
+   "heading": 0.0,
+   "acc": [
+    0.0,
+    0.0
+   ],
+   "trajectory": [
+    [
+     34.65,
+     46.24
+    ]
+   ],
+   "dist_ball": null
+  },
+  {
+   "id": 9,
+   "team": 0,
+   "jersey": 80,
+   "pos": [
+    21.0,
+    37.4
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "speed": 0.0,
+   "heading": 0.0,
+   "acc": [
+    0.0,
+    0.0
+   ],
+   "trajectory": [
+    [
+     21.0,
+     37.4
+    ]
+   ],
+   "dist_ball": null
+  },
+  {
+   "id": 10,
+   "team": 0,
+   "jersey": 91,
+   "pos": [
+    52.5,
+    31.96
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "speed": 0.0,
+   "heading": 0.0,
+   "acc": [
+    0.0,
+    0.0
+   ],
+   "trajectory": [
+    [
+     52.5,
+     31.96
+    ]
+   ],
+   "dist_ball": null
+  },
+  {
+   "id": 11,
+   "team": 1,
+   "jersey": 1,
+   "pos": [
+    80.85,
+    34.68
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "speed": 0.0,
+   "heading": 0.0,
+   "acc": [
+    0.0,
+    0.0
+   ],
+   "trajectory": [
+    [
+     80.85,
+     34.68
+    ]
+   ],
+   "dist_ball": null
+  },
+  {
+   "id": 12,
+   "team": 1,
+   "jersey": 6,
+   "pos": [
+    54.6,
+    50.32
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "speed": 0.0,
+   "heading": 0.0,
+   "acc": [
+    0.0,
+    0.0
+   ],
+   "trajectory": [
+    [
+     54.6,
+     50.32
+    ]
+   ],
+   "dist_ball": null
+  },
+  {
+   "id": 13,
+   "team": 1,
+   "jersey": 13,
+   "pos": [
+    29.4,
+    32.64
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "speed": 0.0,
+   "heading": 0.0,
+   "acc": [
+    0.0,
+    0.0
+   ],
+   "trajectory": [
+    [
+     29.4,
+     32.64
+    ]
+   ],
+   "dist_ball": null
+  },
+  {
+   "id": 14,
+   "team": 1,
+   "jersey": 22,
+   "pos": [
+    33.6,
+    21.08
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "speed": 0.0,
+   "heading": 0.0,
+   "acc": [
+    0.0,
+    0.0
+   ],
+   "trajectory": [
+    [
+     33.6,
+     21.08
+    ]
+   ],
+   "dist_ball": null
+  },
+  {
+   "id": 15,
+   "team": 1,
+   "jersey": 28,
+   "pos": [
+    28.35,
+    25.16
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "speed": 0.0,
+   "heading": 0.0,
+   "acc": [
+    0.0,
+    0.0
+   ],
+   "trajectory": [
+    [
+     28.35,
+     25.16
+    ]
+   ],
+   "dist_ball": null
+  },
+  {
+   "id": 16,
+   "team": 1,
+   "jersey": 32,
+   "pos": [
+    35.7,
+    39.44
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "speed": 0.0,
+   "heading": 0.0,
+   "acc": [
+    0.0,
+    0.0
+   ],
+   "trajectory": [
+    [
+     35.7,
+     39.44
+    ]
+   ],
+   "dist_ball": null
+  },
+  {
+   "id": 17,
+   "team": 1,
+   "jersey": 40,
+   "pos": [
+    32.55,
+    53.72
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "speed": 0.0,
+   "heading": 0.0,
+   "acc": [
+    0.0,
+    0.0
+   ],
+   "trajectory": [
+    [
+     32.55,
+     53.72
+    ]
+   ],
+   "dist_ball": null
+  },
+  {
+   "id": 18,
+   "team": 1,
+   "jersey": 43,
+   "pos": [
+    52.5,
+    14.96
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "speed": 0.0,
+   "heading": 0.0,
+   "acc": [
+    0.0,
+    0.0
+   ],
+   "trajectory": [
+    [
+     52.5,
+     14.96
+    ]
+   ],
+   "dist_ball": null
+  },
+  {
+   "id": 19,
+   "team": 1,
+   "jersey": 44,
+   "pos": [
+    52.5,
+    27.2
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "speed": 0.0,
+   "heading": 0.0,
+   "acc": [
+    0.0,
+    0.0
+   ],
+   "trajectory": [
+    [
+     52.5,
+     27.2
+    ]
+   ],
+   "dist_ball": null
+  },
+  {
+   "id": 20,
+   "team": 1,
+   "jersey": 49,
+   "pos": [
+    24.15,
+    34.0
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "speed": 0.0,
+   "heading": 0.0,
+   "acc": [
+    0.0,
+    0.0
+   ],
+   "trajectory": [
+    [
+     24.15,
+     34.0
+    ]
+   ],
+   "dist_ball": null
+  },
+  {
+   "id": 21,
+   "team": 1,
+   "jersey": 56,
+   "pos": [
+    48.3,
+    36.72
+   ],
+   "vel": [
+    0.0,
+    0.0
+   ],
+   "speed": 0.0,
+   "heading": 0.0,
+   "acc": [
+    0.0,
+    0.0
+   ],
+   "trajectory": [
+    [
+     48.3,
+     36.72
+    ]
+   ],
+   "dist_ball": null
+  }
+ ],
+ "edges": [
+  {
+   "i": 0,
+   "j": 2,
+   "dist": 17.099520461112352,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 1
+  },
+  {
+   "i": 0,
+   "j": 8,
+   "dist": 13.74534102887229,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 1
+  },
+  {
+   "i": 0,
+   "j": 10,
+   "dist": 10.04303241058198,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 1
+  },
+  {
+   "i": 0,
+   "j": 13,
+   "dist": 13.91836556496487,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 0,
+   "j": 14,
+   "dist": 17.12369411079279,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 0,
+   "j": 16,
+   "dist": 8.406479643703415,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 0,
+   "j": 19,
+   "dist": 12.485515608095646,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 0,
+   "j": 21,
+   "dist": 5.42329235796855,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 1,
+   "j": 9,
+   "dist": 7.505757789857064,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 1
+  },
+  {
+   "i": 1,
+   "j": 13,
+   "dist": 2.2073513539987255,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 1,
+   "j": 15,
+   "dist": 8.22727780009889,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 1,
+   "j": 16,
+   "dist": 10.39299764264382,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 1,
+   "j": 20,
+   "dist": 3.222561093292106,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 2,
+   "j": 5,
+   "dist": 10.007677053142753,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 1
+  },
+  {
+   "i": 2,
+   "j": 13,
+   "dist": 8.90214019211111,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 2,
+   "j": 14,
+   "dist": 4.161838536031879,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 2,
+   "j": 15,
+   "dist": 2.501919263285688,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 3,
+   "j": 5,
+   "dist": 18.061231962410538,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 1
+  },
+  {
+   "i": 3,
+   "j": 7,
+   "dist": 38.53495036976173,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 1
+  },
+  {
+   "i": 3,
+   "j": 9,
+   "dist": 17.892177061498135,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 1
+  },
+  {
+   "i": 3,
+   "j": 20,
+   "dist": 19.101374296107597,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 4,
+   "j": 7,
+   "dist": 24.755122702180252,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 1
+  },
+  {
+   "i": 4,
+   "j": 11,
+   "dist": 46.84367193122246,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 4,
+   "j": 12,
+   "dist": 18.520866610393796,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 4,
+   "j": 17,
+   "dist": 20.026232796010337,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 5,
+   "j": 6,
+   "dist": 30.202920388598184,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 1
+  },
+  {
+   "i": 5,
+   "j": 14,
+   "dist": 11.865955503034726,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 5,
+   "j": 15,
+   "dist": 9.26984358012583,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 5,
+   "j": 20,
+   "dist": 15.780354875604035,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 6,
+   "j": 11,
+   "dist": 42.97938575642979,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 6,
+   "j": 14,
+   "dist": 22.19621814634196,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 6,
+   "j": 18,
+   "dist": 10.02760689297302,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 7,
+   "j": 9,
+   "dist": 24.569908424737772,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 1
+  },
+  {
+   "i": 7,
+   "j": 17,
+   "dist": 12.485515608095648,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 8,
+   "j": 9,
+   "dist": 16.26247521135698,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 1
+  },
+  {
+   "i": 8,
+   "j": 12,
+   "dist": 20.36292955348026,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 8,
+   "j": 16,
+   "dist": 6.880588637609434,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 8,
+   "j": 17,
+   "dist": 7.769195582555506,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 8,
+   "j": 21,
+   "dist": 16.641901934574665,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 9,
+   "j": 16,
+   "dist": 14.840875984927576,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 9,
+   "j": 17,
+   "dist": 19.993621482862977,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 9,
+   "j": 20,
+   "dist": 4.634921790062911,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 10,
+   "j": 11,
+   "dist": 28.480184339291057,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 10,
+   "j": 12,
+   "dist": 18.47970778989755,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 10,
+   "j": 19,
+   "dist": 4.7599999999999945,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 10,
+   "j": 21,
+   "dist": 6.348039067302594,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 0
+  },
+  {
+   "i": 11,
+   "j": 12,
+   "dist": 30.556048501074212,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 1
+  },
+  {
+   "i": 11,
+   "j": 18,
+   "dist": 34.534054207405184,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 1
+  },
+  {
+   "i": 11,
+   "j": 19,
+   "dist": 29.320179058116263,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 1
+  },
+  {
+   "i": 12,
+   "j": 17,
+   "dist": 22.31059165508616,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 1
+  },
+  {
+   "i": 12,
+   "j": 21,
+   "dist": 14.988328792764054,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 1
+  },
+  {
+   "i": 13,
+   "j": 15,
+   "dist": 7.55333701088466,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 1
+  },
+  {
+   "i": 13,
+   "j": 16,
+   "dist": 9.269843580125825,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 1
+  },
+  {
+   "i": 14,
+   "j": 18,
+   "dist": 19.866162185988514,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 1
+  },
+  {
+   "i": 14,
+   "j": 19,
+   "dist": 19.866162185988514,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 1
+  },
+  {
+   "i": 15,
+   "j": 20,
+   "dist": 9.78701180136205,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 1
+  },
+  {
+   "i": 18,
+   "j": 19,
+   "dist": 12.240000000000006,
+   "rel_vel": 0.0,
+   "closing": -0.0,
+   "same_team": 1
+  }
+ ]
+}

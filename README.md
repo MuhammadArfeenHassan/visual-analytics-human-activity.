@@ -9,6 +9,7 @@ Each folder is one assignment: the code, the result figures and tables, and the 
 | 01 | [Player detection + optical flow vs block matching](01-player-detection-optical-flow/) | Sep 18, 2026 | Farnebäck optical flow vs my own block matching on soccer and weightlifting clips; players found with DBSCAN on (x, y, t) and split into teams with K-means on colour histograms. |
 | 02 | [Motion fields: optical flow vs block matching](02-motion-fields/) | Sep 26, 2026 | Arrow plots and magnitude heatmap videos of both motion fields; coarse-to-fine block matching (~5× faster than exhaustive) and a cleaning step for noisy vectors. |
 | 03 | [2D shape and human pose](03-shape-and-pose/) | Oct 10, 2026 | Shape histograms and Hu moments of body silhouettes, YOLO vs MediaPipe skeletons, and per-joint activity over a snatch video. |
+| 04 | [MRF vs GCN for pose + soccer coverage MRF](04-mrf-vs-gcn-soccer-graph/) | Oct 25, 2026 | Yoga pose classification with a tree MRF vs a GCN, and a from-scratch MRF over a dynamic player graph that predicts which part of the pitch each player covers. |
 
 ## Tools
 

@@ -1,0 +1,10 @@
+numpy
+opencv-python
+matplotlib
+pandas
+scipy
+scikit-learn>=1.6
+torch
+torch_geometric
+pgmpy>=1.0
+ultralytics
