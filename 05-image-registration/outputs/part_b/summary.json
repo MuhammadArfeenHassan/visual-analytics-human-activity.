@@ -1,0 +1,42 @@
+{
+ "frames": [
+  273,
+  292
+ ],
+ "pairs": 19,
+ "persons_per_frame": [
+  15,
+  21
+ ],
+ "ball_frames": 20,
+ "excluded_area_pct": [
+  13.4,
+  14.7
+ ],
+ "overlay_area_pct": 2.38,
+ "total_camera_shift_px": [
+  -202.23134561818324,
+  -0.020697633448946817
+ ],
+ "total_scale": 0.9649057852827245,
+ "mean_bg_ncc": {
+  "ncc_identity": 0.8756984789999023,
+  "ncc_translation": 0.9904182966033105,
+  "ncc_affine_nomask": 0.9456220454373441,
+  "ncc_affine_no_fg_mask": 0.9931747818808766,
+  "ncc_affine": 0.9931157741950348
+ },
+ "mean_bg_rmse": {
+  "rmse_identity": 15.894923966231126,
+  "rmse_translation": 4.362994124971968,
+  "rmse_affine_nomask": 10.500540198453512,
+  "rmse_affine_no_fg_mask": 3.6229541973394577,
+  "rmse_affine": 3.6169519352983457
+ },
+ "mean_diff_vs_ecc_px": 0.29116702859837656,
+ "mean_diff_vs_features_px": 0.5632037362152544,
+ "mean_diff_nomask_px": 7.195586048445558,
+ "mean_diff_no_fg_mask_px": 0.5037199330616094,
+ "cumulative_drift_no_fg_mask_px": 9.198712692364236,
+ "players_tracked": 19
+}

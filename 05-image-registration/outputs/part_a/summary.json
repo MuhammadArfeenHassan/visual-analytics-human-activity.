@@ -1,0 +1,86 @@
+{
+ "frames": [
+  40,
+  55
+ ],
+ "pairs": 15,
+ "regions": 180,
+ "region_px": 65,
+ "work_width": 1920,
+ "mean_ncc": {
+  "ncc_identity": 0.6108475359253409,
+  "ncc_keypoint": 0.8247355731295888,
+  "ncc_affine": 0.9588140349058496
+ },
+ "mean_rmse": {
+  "rmse_identity": 37.947294902430144,
+  "rmse_keypoint": 25.06938194576167,
+  "rmse_affine": 11.404208550223032
+ },
+ "ncc_by_joint": {
+  "l_shoulder": {
+   "ncc_identity": 0.588,
+   "ncc_keypoint": 0.918,
+   "ncc_affine": 0.992
+  },
+  "r_shoulder": {
+   "ncc_identity": 0.538,
+   "ncc_keypoint": 0.947,
+   "ncc_affine": 0.99
+  },
+  "l_elbow": {
+   "ncc_identity": 0.763,
+   "ncc_keypoint": 0.859,
+   "ncc_affine": 0.95
+  },
+  "r_elbow": {
+   "ncc_identity": 0.816,
+   "ncc_keypoint": 0.871,
+   "ncc_affine": 0.985
+  },
+  "l_wrist": {
+   "ncc_identity": 0.496,
+   "ncc_keypoint": 0.807,
+   "ncc_affine": 0.954
+  },
+  "r_wrist": {
+   "ncc_identity": 0.565,
+   "ncc_keypoint": 0.669,
+   "ncc_affine": 0.9
+  },
+  "l_hip": {
+   "ncc_identity": 0.441,
+   "ncc_keypoint": 0.871,
+   "ncc_affine": 0.937
+  },
+  "r_hip": {
+   "ncc_identity": 0.378,
+   "ncc_keypoint": 0.855,
+   "ncc_affine": 0.955
+  },
+  "l_knee": {
+   "ncc_identity": 0.595,
+   "ncc_keypoint": 0.805,
+   "ncc_affine": 0.967
+  },
+  "r_knee": {
+   "ncc_identity": 0.668,
+   "ncc_keypoint": 0.867,
+   "ncc_affine": 0.979
+  },
+  "l_ankle": {
+   "ncc_identity": 0.735,
+   "ncc_keypoint": 0.76,
+   "ncc_affine": 0.942
+  },
+  "r_ankle": {
+   "ncc_identity": 0.748,
+   "ncc_keypoint": 0.668,
+   "ncc_affine": 0.956
+  }
+ },
+ "regions_worse_than_keypoint_shift": 0,
+ "regions_ncc_below_0_8": 4,
+ "regions_fallback_to_translation": 7,
+ "regions_restarted_from_zero": 2
+}
