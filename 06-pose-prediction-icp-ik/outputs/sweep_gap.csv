@@ -1,0 +1,17 @@
+movement,clip,gap_ms,step,n,icp_correct_matches_pct,static,const_velocity,icp,ik_trend
+Discus spin,Spin_discus_error_6_cam_5,16.7,1,358,98.813,4.515,0.891,3.048,0.961
+Discus spin,Spin_discus_error_6_cam_5,33.3,2,356,96.723,8.823,2.664,6.141,2.812
+Discus spin,Spin_discus_error_6_cam_5,66.7,4,352,91.501,17.617,7.529,13.124,7.507
+Discus spin,Spin_discus_error_6_cam_5,133.3,8,344,80.766,34.76,27.015,29.097,24.465
+Discus spin,Spin_discus_error_6_cam_6,16.7,1,358,99.092,2.444,0.502,1.922,0.557
+Discus spin,Spin_discus_error_6_cam_6,33.3,2,356,96.746,4.842,1.54,3.841,1.733
+Discus spin,Spin_discus_error_6_cam_6,66.7,4,352,91.548,9.897,4.57,7.954,5.485
+Discus spin,Spin_discus_error_6_cam_6,133.3,8,344,80.911,20.191,15.087,18.781,18.522
+Running,Running_79_cam_3,16.7,2,171,100.0,9.067,1.067,2.932,1.08
+Running,Running_79_cam_3,33.3,4,167,99.401,17.927,3.904,6.092,3.86
+Running,Running_79_cam_3,66.7,8,159,95.807,35.334,13.515,15.393,13.218
+Running,Running_79_cam_3,133.3,16,143,84.615,68.232,40.693,40.36,38.803
+Running,Running_79_cam_4,16.7,2,171,99.123,5.804,0.81,2.052,0.794
+Running,Running_79_cam_4,33.3,4,167,97.705,11.545,2.932,4.493,2.862
+Running,Running_79_cam_4,66.7,8,159,92.453,23.033,10.486,10.992,10.425
+Running,Running_79_cam_4,133.3,16,143,84.033,45.232,31.085,28.868,30.972

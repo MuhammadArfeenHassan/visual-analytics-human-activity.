@@ -1,0 +1,5 @@
+movement,clip,cam,fps,step,t,t1,t2,motion_px,accel_px,icp_iterations,icp_rotation_deg,icp_correct_matches,ik_fit_rmse
+Discus spin,Spin_discus_error_6_cam_5,camera 5,60.0,2,86,88,90,9.763,1.054,2,0.303,12,0.0
+Discus spin,Spin_discus_error_6_cam_6,tnf_camera_6,60.0,2,86,88,90,7.78,0.763,2,0.253,12,0.0
+Running,Running_79_cam_3,rm_camera_3,120.0,4,87,91,95,18.321,1.67,2,0.79,12,0.0
+Running,Running_79_cam_4,camera 4,120.0,4,87,91,95,11.751,1.257,2,-0.533,12,0.0

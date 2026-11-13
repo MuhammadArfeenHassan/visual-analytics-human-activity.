@@ -11,6 +11,7 @@ Each folder is one assignment: the code, the result figures and tables, and the 
 | 03 | [2D shape and human pose](03-shape-and-pose/) | Oct 10, 2026 | Shape histograms and Hu moments of body silhouettes, YOLO vs MediaPipe skeletons, and per-joint activity over a snatch video. |
 | 04 | [MRF vs GCN for pose + soccer coverage MRF](04-mrf-vs-gcn-soccer-graph/) | Oct 25, 2026 | Yoga pose classification with a tree MRF vs a GCN, and a from-scratch MRF over a dynamic player graph that predicts which part of the pitch each player covers. |
 | 05 | [Image registration: body regions and camera motion](05-image-registration/) | Nov 3, 2026 | My own affine Lucas–Kanade: registering regions around body joints, and estimating a broadcast camera's pan/zoom to get players' real displacement. |
+| 06 | [Pose prediction: ICP vs inverse kinematics](06-pose-prediction-icp-ik/) | Nov 12, 2026 | Predicting the pose at t+2 from t and t+1 on AthletePose3D, with ICP and with a 2D kinematic chain + IK objective, scored with MPJPE. |
 
 ## Tools
 

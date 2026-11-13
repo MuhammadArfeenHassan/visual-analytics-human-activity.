@@ -1,0 +1,33 @@
+movement,clip,method,mpjpe_px,mpjpe_root_px
+Discus spin,Spin_discus_error_6_cam_5,static,9.763,9.821
+Discus spin,Spin_discus_error_6_cam_5,const_velocity,1.054,1.252
+Discus spin,Spin_discus_error_6_cam_5,icp,10.155,9.598
+Discus spin,Spin_discus_error_6_cam_5,ik_trend,1.31,1.599
+Discus spin,Spin_discus_error_6_cam_5,ik_trend_yolo,2.247,2.258
+Discus spin,Spin_discus_error_6_cam_5,icp_known,10.155,9.598
+Discus spin,Spin_discus_error_6_cam_5,yolo,4.69,4.927
+Discus spin,Spin_discus_error_6_cam_5,yolo_raw,20.652,32.566
+Discus spin,Spin_discus_error_6_cam_6,static,7.78,7.867
+Discus spin,Spin_discus_error_6_cam_6,const_velocity,0.763,0.803
+Discus spin,Spin_discus_error_6_cam_6,icp,7.915,7.937
+Discus spin,Spin_discus_error_6_cam_6,ik_trend,1.266,1.296
+Discus spin,Spin_discus_error_6_cam_6,ik_trend_yolo,3.326,3.294
+Discus spin,Spin_discus_error_6_cam_6,icp_known,7.915,7.937
+Discus spin,Spin_discus_error_6_cam_6,yolo,8.642,8.783
+Discus spin,Spin_discus_error_6_cam_6,yolo_raw,25.841,30.228
+Running,Running_79_cam_3,static,18.321,4.981
+Running,Running_79_cam_3,const_velocity,1.67,1.728
+Running,Running_79_cam_3,icp,4.826,4.867
+Running,Running_79_cam_3,ik_trend,1.905,1.769
+Running,Running_79_cam_3,ik_trend_yolo,2.2,1.855
+Running,Running_79_cam_3,icp_known,4.826,4.867
+Running,Running_79_cam_3,yolo,6.735,7.828
+Running,Running_79_cam_3,yolo_raw,10.682,22.34
+Running,Running_79_cam_4,static,11.751,5.432
+Running,Running_79_cam_4,const_velocity,1.257,1.082
+Running,Running_79_cam_4,icp,5.302,5.276
+Running,Running_79_cam_4,ik_trend,1.63,1.524
+Running,Running_79_cam_4,ik_trend_yolo,1.069,0.938
+Running,Running_79_cam_4,icp_known,5.302,5.276
+Running,Running_79_cam_4,yolo,4.086,3.912
+Running,Running_79_cam_4,yolo_raw,7.19,21.737

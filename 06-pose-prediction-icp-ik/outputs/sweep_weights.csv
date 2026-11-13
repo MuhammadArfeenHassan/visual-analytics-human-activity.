@@ -1,0 +1,77 @@
+clip,movement,term,value,median_mpjpe
+Spin_discus_error_6_cam_5,Discus spin,lam_len,0.0,2.846
+Spin_discus_error_6_cam_5,Discus spin,lam_len,0.03,2.78
+Spin_discus_error_6_cam_5,Discus spin,lam_len,0.1,2.748
+Spin_discus_error_6_cam_5,Discus spin,lam_len,0.3,2.898
+Spin_discus_error_6_cam_5,Discus spin,lam_len,1.0,3.334
+Spin_discus_error_6_cam_5,Discus spin,lam_obs_raw,0.01,7.688
+Spin_discus_error_6_cam_5,Discus spin,lam_obs_raw,0.03,9.55
+Spin_discus_error_6_cam_5,Discus spin,lam_obs_raw,0.1,12.431
+Spin_discus_error_6_cam_5,Discus spin,lam_obs_raw,0.3,15.135
+Spin_discus_error_6_cam_5,Discus spin,lam_obs_raw,1.0,17.195
+Spin_discus_error_6_cam_5,Discus spin,lam_obs_raw,3.0,18.661
+Spin_discus_error_6_cam_5,Discus spin,lam_obs_corrected,0.01,2.839
+Spin_discus_error_6_cam_5,Discus spin,lam_obs_corrected,0.03,2.965
+Spin_discus_error_6_cam_5,Discus spin,lam_obs_corrected,0.1,3.203
+Spin_discus_error_6_cam_5,Discus spin,lam_obs_corrected,0.3,3.601
+Spin_discus_error_6_cam_5,Discus spin,lam_obs_corrected,1.0,4.177
+Spin_discus_error_6_cam_5,Discus spin,lam_obs_corrected,3.0,4.784
+Spin_discus_error_6_cam_5,Discus spin,yolo_alone_raw,inf,21.363
+Spin_discus_error_6_cam_5,Discus spin,yolo_alone_corrected,inf,5.741
+Spin_discus_error_6_cam_6,Discus spin,lam_len,0.0,1.733
+Spin_discus_error_6_cam_6,Discus spin,lam_len,0.03,1.734
+Spin_discus_error_6_cam_6,Discus spin,lam_len,0.1,1.723
+Spin_discus_error_6_cam_6,Discus spin,lam_len,0.3,1.791
+Spin_discus_error_6_cam_6,Discus spin,lam_len,1.0,2.366
+Spin_discus_error_6_cam_6,Discus spin,lam_obs_raw,0.01,2.223
+Spin_discus_error_6_cam_6,Discus spin,lam_obs_raw,0.03,2.785
+Spin_discus_error_6_cam_6,Discus spin,lam_obs_raw,0.1,4.005
+Spin_discus_error_6_cam_6,Discus spin,lam_obs_raw,0.3,5.457
+Spin_discus_error_6_cam_6,Discus spin,lam_obs_raw,1.0,6.975
+Spin_discus_error_6_cam_6,Discus spin,lam_obs_raw,3.0,8.593
+Spin_discus_error_6_cam_6,Discus spin,lam_obs_corrected,0.01,1.793
+Spin_discus_error_6_cam_6,Discus spin,lam_obs_corrected,0.03,1.828
+Spin_discus_error_6_cam_6,Discus spin,lam_obs_corrected,0.1,2.046
+Spin_discus_error_6_cam_6,Discus spin,lam_obs_corrected,0.3,2.356
+Spin_discus_error_6_cam_6,Discus spin,lam_obs_corrected,1.0,2.817
+Spin_discus_error_6_cam_6,Discus spin,lam_obs_corrected,3.0,3.252
+Spin_discus_error_6_cam_6,Discus spin,yolo_alone_raw,inf,11.957
+Spin_discus_error_6_cam_6,Discus spin,yolo_alone_corrected,inf,3.972
+Running_79_cam_3,Running,lam_len,0.0,3.817
+Running_79_cam_3,Running,lam_len,0.03,3.84
+Running_79_cam_3,Running,lam_len,0.1,3.852
+Running_79_cam_3,Running,lam_len,0.3,3.844
+Running_79_cam_3,Running,lam_len,1.0,4.044
+Running_79_cam_3,Running,lam_obs_raw,0.01,3.472
+Running_79_cam_3,Running,lam_obs_raw,0.03,3.191
+Running_79_cam_3,Running,lam_obs_raw,0.1,3.191
+Running_79_cam_3,Running,lam_obs_raw,0.3,4.069
+Running_79_cam_3,Running,lam_obs_raw,1.0,5.645
+Running_79_cam_3,Running,lam_obs_raw,3.0,7.316
+Running_79_cam_3,Running,lam_obs_corrected,0.01,3.521
+Running_79_cam_3,Running,lam_obs_corrected,0.03,3.168
+Running_79_cam_3,Running,lam_obs_corrected,0.1,2.977
+Running_79_cam_3,Running,lam_obs_corrected,0.3,3.169
+Running_79_cam_3,Running,lam_obs_corrected,1.0,3.74
+Running_79_cam_3,Running,lam_obs_corrected,3.0,4.259
+Running_79_cam_3,Running,yolo_alone_raw,inf,11.047
+Running_79_cam_3,Running,yolo_alone_corrected,inf,5.547
+Running_79_cam_4,Running,lam_len,0.0,2.871
+Running_79_cam_4,Running,lam_len,0.03,2.859
+Running_79_cam_4,Running,lam_len,0.1,2.886
+Running_79_cam_4,Running,lam_len,0.3,2.936
+Running_79_cam_4,Running,lam_len,1.0,3.156
+Running_79_cam_4,Running,lam_obs_raw,0.01,2.76
+Running_79_cam_4,Running,lam_obs_raw,0.03,2.518
+Running_79_cam_4,Running,lam_obs_raw,0.1,2.445
+Running_79_cam_4,Running,lam_obs_raw,0.3,3.019
+Running_79_cam_4,Running,lam_obs_raw,1.0,4.335
+Running_79_cam_4,Running,lam_obs_raw,3.0,6.011
+Running_79_cam_4,Running,lam_obs_corrected,0.01,2.785
+Running_79_cam_4,Running,lam_obs_corrected,0.03,2.521
+Running_79_cam_4,Running,lam_obs_corrected,0.1,2.221
+Running_79_cam_4,Running,lam_obs_corrected,0.3,2.337
+Running_79_cam_4,Running,lam_obs_corrected,1.0,2.675
+Running_79_cam_4,Running,lam_obs_corrected,3.0,3.038
+Running_79_cam_4,Running,yolo_alone_raw,inf,9.214
+Running_79_cam_4,Running,yolo_alone_corrected,inf,4.026
