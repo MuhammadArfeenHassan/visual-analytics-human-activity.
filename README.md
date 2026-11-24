@@ -12,6 +12,7 @@ Each folder is one assignment: the code, the result figures and tables, and the 
 | 04 | [MRF vs GCN for pose + soccer coverage MRF](04-mrf-vs-gcn-soccer-graph/) | Oct 25, 2026 | Yoga pose classification with a tree MRF vs a GCN, and a from-scratch MRF over a dynamic player graph that predicts which part of the pitch each player covers. |
 | 05 | [Image registration: body regions and camera motion](05-image-registration/) | Nov 3, 2026 | My own affine Lucas–Kanade: registering regions around body joints, and estimating a broadcast camera's pan/zoom to get players' real displacement. |
 | 06 | [Pose prediction: ICP vs inverse kinematics](06-pose-prediction-icp-ik/) | Nov 12, 2026 | Predicting the pose at t+2 from t and t+1 on AthletePose3D, with ICP and with a 2D kinematic chain + IK objective, scored with MPJPE. |
+| 07 | [Human detection: GMM vs Viola–Jones vs YOLO](07-human-detection-gmm-vj-yolo/) | Nov 23, 2026 | Background subtraction, Haar cascades and YOLO11 on a soccer clip and a kettlebell swing, against my own ground-truth boxes (precision, recall, IoU). |
 
 ## Tools
 

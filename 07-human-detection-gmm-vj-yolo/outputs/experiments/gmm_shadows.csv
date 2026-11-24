@@ -1,0 +1,7 @@
+case,shadows,TP,FP,FN,precision,recall,mean_iou_B
+B,off,,,,,,0.535
+B,on_kept,,,,,,0.535
+B,on_removed,,,,,,0.355
+A,off,30,18,38,0.625,0.441,
+A,on_kept,30,41,38,0.423,0.441,
+A,on_removed,37,19,31,0.661,0.544,

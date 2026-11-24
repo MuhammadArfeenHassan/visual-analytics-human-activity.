@@ -1,0 +1,17 @@
+{
+ "haar": {
+  "stages": 30,
+  "weak_classifiers": 1464,
+  "first_stage": 9
+ },
+ "camera": {
+  "fg_still": 8.333016982100938,
+  "fg_moving": 15.746085403311964,
+  "zoom_still": 0.04281233623623848,
+  "zoom_moving": 0.22165408730506897,
+  "pan_still": 0.5827945498714863,
+  "pan_moving": 1.1981967654052978,
+  "pan_clip_speed": 4.887932315626262,
+  "pan_clip_fg": 7.883862419307511
+ }
+}

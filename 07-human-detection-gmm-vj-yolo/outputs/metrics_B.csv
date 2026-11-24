@@ -1,0 +1,16 @@
+frame,method,iou,detections
+10,GMM,0.355,1
+10,Viola-Jones,0.0,0
+10,YOLO,0.977,1
+25,GMM,0.426,1
+25,Viola-Jones,0.0,1
+25,YOLO,0.911,2
+40,GMM,0.31,1
+40,Viola-Jones,0.0,0
+40,YOLO,0.92,1
+55,GMM,0.328,1
+55,Viola-Jones,0.0,0
+55,YOLO,0.96,1
+mean,GMM,0.355,1.0
+mean,Viola-Jones,0.0,0.25
+mean,YOLO,0.942,1.25
