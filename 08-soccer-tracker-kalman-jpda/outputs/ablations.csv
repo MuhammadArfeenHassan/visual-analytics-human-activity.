@@ -1,0 +1,22 @@
+stride,config,id_switches,fragments,missed_pct,extra_pct,tracks_started
+1,full tracker,0,0,0.0,0.0,20
+1,no JPDA (hard Hungarian update),8,6,0.6,2.3,22
+1,no appearance term,2,2,0.0,0.0,20
+1,no confidence term,0,0,0.0,0.0,20
+1,IoU only (SORT-like cost),0,0,0.1,0.1,20
+1,motion only (Mahalanobis),8,4,0.4,1.7,22
+1,no camera compensation,0,0,0.2,0.4,20
+2,full tracker,17,8,3.0,8.6,24
+2,no JPDA (hard Hungarian update),17,13,5.5,21.8,32
+2,no appearance term,24,12,4.2,11.8,27
+2,no confidence term,22,11,3.8,11.5,26
+2,IoU only (SORT-like cost),18,12,4.2,10.4,28
+2,motion only (Mahalanobis),28,13,6.5,14.1,39
+2,no camera compensation,44,21,6.8,22.7,30
+3,full tracker,11,7,8.7,9.0,37
+3,no JPDA (hard Hungarian update),9,8,8.8,9.0,38
+3,no appearance term,22,17,10.2,16.0,43
+3,no confidence term,12,8,8.7,9.8,40
+3,IoU only (SORT-like cost),22,17,18.1,13.8,93
+3,motion only (Mahalanobis),18,14,15.0,13.8,67
+3,no camera compensation,58,42,13.1,38.8,46

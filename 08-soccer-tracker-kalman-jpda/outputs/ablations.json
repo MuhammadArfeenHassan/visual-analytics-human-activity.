@@ -1,0 +1,191 @@
+[
+ {
+  "stride": 1,
+  "config": "full tracker",
+  "id_switches": 0,
+  "fragments": 0,
+  "missed_pct": 0.0,
+  "extra_pct": 0.0,
+  "tracks_started": 20
+ },
+ {
+  "stride": 1,
+  "config": "no JPDA (hard Hungarian update)",
+  "id_switches": 8,
+  "fragments": 6,
+  "missed_pct": 0.6272050176401411,
+  "extra_pct": 2.3128185025480206,
+  "tracks_started": 22
+ },
+ {
+  "stride": 1,
+  "config": "no appearance term",
+  "id_switches": 2,
+  "fragments": 2,
+  "missed_pct": 0.0,
+  "extra_pct": 0.03920031360250882,
+  "tracks_started": 20
+ },
+ {
+  "stride": 1,
+  "config": "no confidence term",
+  "id_switches": 0,
+  "fragments": 0,
+  "missed_pct": 0.0,
+  "extra_pct": 0.0,
+  "tracks_started": 20
+ },
+ {
+  "stride": 1,
+  "config": "IoU only (SORT-like cost)",
+  "id_switches": 0,
+  "fragments": 0,
+  "missed_pct": 0.07840062720501764,
+  "extra_pct": 0.11760094080752646,
+  "tracks_started": 20
+ },
+ {
+  "stride": 1,
+  "config": "motion only (Mahalanobis)",
+  "id_switches": 8,
+  "fragments": 4,
+  "missed_pct": 0.3528028224225794,
+  "extra_pct": 1.6856134849078792,
+  "tracks_started": 22
+ },
+ {
+  "stride": 1,
+  "config": "no camera compensation",
+  "id_switches": 0,
+  "fragments": 0,
+  "missed_pct": 0.23520188161505293,
+  "extra_pct": 0.43120344962759705,
+  "tracks_started": 20
+ },
+ {
+  "stride": 2,
+  "config": "full tracker",
+  "id_switches": 17,
+  "fragments": 8,
+  "missed_pct": 2.985074626865672,
+  "extra_pct": 8.562450903377847,
+  "tracks_started": 24
+ },
+ {
+  "stride": 2,
+  "config": "no JPDA (hard Hungarian update)",
+  "id_switches": 17,
+  "fragments": 13,
+  "missed_pct": 5.498821681068343,
+  "extra_pct": 21.75962293794187,
+  "tracks_started": 32
+ },
+ {
+  "stride": 2,
+  "config": "no appearance term",
+  "id_switches": 24,
+  "fragments": 12,
+  "missed_pct": 4.241948153967007,
+  "extra_pct": 11.783189316575019,
+  "tracks_started": 27
+ },
+ {
+  "stride": 2,
+  "config": "no confidence term",
+  "id_switches": 22,
+  "fragments": 11,
+  "missed_pct": 3.8491751767478397,
+  "extra_pct": 11.547525530243519,
+  "tracks_started": 26
+ },
+ {
+  "stride": 2,
+  "config": "IoU only (SORT-like cost)",
+  "id_switches": 18,
+  "fragments": 12,
+  "missed_pct": 4.241948153967007,
+  "extra_pct": 10.369206598586016,
+  "tracks_started": 28
+ },
+ {
+  "stride": 2,
+  "config": "motion only (Mahalanobis)",
+  "id_switches": 28,
+  "fragments": 13,
+  "missed_pct": 6.520031421838177,
+  "extra_pct": 14.139827179890023,
+  "tracks_started": 39
+ },
+ {
+  "stride": 2,
+  "config": "no camera compensation",
+  "id_switches": 44,
+  "fragments": 21,
+  "missed_pct": 6.8342498036135115,
+  "extra_pct": 22.70227808326787,
+  "tracks_started": 30
+ },
+ {
+  "stride": 3,
+  "config": "full tracker",
+  "id_switches": 11,
+  "fragments": 7,
+  "missed_pct": 8.654970760233919,
+  "extra_pct": 9.005847953216374,
+  "tracks_started": 37
+ },
+ {
+  "stride": 3,
+  "config": "no JPDA (hard Hungarian update)",
+  "id_switches": 9,
+  "fragments": 8,
+  "missed_pct": 8.771929824561404,
+  "extra_pct": 9.005847953216374,
+  "tracks_started": 38
+ },
+ {
+  "stride": 3,
+  "config": "no appearance term",
+  "id_switches": 22,
+  "fragments": 17,
+  "missed_pct": 10.175438596491228,
+  "extra_pct": 16.023391812865498,
+  "tracks_started": 43
+ },
+ {
+  "stride": 3,
+  "config": "no confidence term",
+  "id_switches": 12,
+  "fragments": 8,
+  "missed_pct": 8.654970760233919,
+  "extra_pct": 9.824561403508772,
+  "tracks_started": 40
+ },
+ {
+  "stride": 3,
+  "config": "IoU only (SORT-like cost)",
+  "id_switches": 22,
+  "fragments": 17,
+  "missed_pct": 18.128654970760234,
+  "extra_pct": 13.801169590643275,
+  "tracks_started": 93
+ },
+ {
+  "stride": 3,
+  "config": "motion only (Mahalanobis)",
+  "id_switches": 18,
+  "fragments": 14,
+  "missed_pct": 14.970760233918128,
+  "extra_pct": 13.801169590643275,
+  "tracks_started": 67
+ },
+ {
+  "stride": 3,
+  "config": "no camera compensation",
+  "id_switches": 58,
+  "fragments": 42,
+  "missed_pct": 13.099415204678362,
+  "extra_pct": 38.83040935672515,
+  "tracks_started": 46
+ }
+]

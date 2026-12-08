@@ -1,0 +1,18 @@
+{
+ "frames": 160,
+ "detections_kept": 2781,
+ "matched_detections": 2529,
+ "detections_discarded": 2512,
+ "track_frames": 2551,
+ "ambiguous_track_frames": 63,
+ "coasting_track_frames": 42,
+ "ended": {
+  "left view": 3
+ },
+ "mean_joint_events": 35.275,
+ "tracks_started": 20,
+ "tracks_confirmed": 20,
+ "mean_confirmed_length": 129.55,
+ "confirmed_per_frame": 15.925,
+ "max_joint_events": 71
+}
